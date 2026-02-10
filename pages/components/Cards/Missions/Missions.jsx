@@ -1,7 +1,7 @@
 import React from "react";
 import styles from "./styles.module.css";
 
-const Missions = ({ title, reward, expierence, onComplete }) => {
+const Mission = ({ title, reward, expierence, onComplete }) => {
   return (
     <div className={styles.main}>
       <div className={styles.missions} onClick={onComplete}>
@@ -19,4 +19,4 @@ const Missions = ({ title, reward, expierence, onComplete }) => {
   );
 };
 
-export default Missions;
+export default Mission;

@@ -4,7 +4,7 @@ import Chrachter from "../Cards/Charachters/Charachter";
 import Missions from "../Cards/Missions/Missions";
 
 const Main = ({ data, setMissions, character, setCharacter }) => {
-  const missionDone = (id, reward, expierence) => {
+  const onMissionDone = (id, reward, expierence) => {
     const updated = data.filter((m) => m.id !== id);
     setMissions(updated);
 
@@ -33,7 +33,7 @@ const Main = ({ data, setMissions, character, setCharacter }) => {
           reward={m.reward}
           expierence={m.expierence}
           id={m.id}
-          onComplete={() => missionDone(m.id, m.reward, m.expierence)}
+          onComplete={() => onMissionDone(m.id, m.reward, m.expierence)}
         />
       ))}
     </main>
