@@ -44,3 +44,27 @@
   color: #ff6b6b;
   font-weight: bold;
 }
+@media (max-width: 768px) {
+  .main {
+    padding: 0.8rem;
+  }
+
+  .chrachter {
+    width: 100%;
+    max-width: 360px;
+    padding: 0.8rem;
+  }
+
+  .title {
+    font-size: 19px;
+  }
+
+  .stats p {
+    font-size: 14px;
+  }
+
+  .upgradeBtn {
+    padding: 9px 12px;
+    font-size: 14px;
+  }
+}

@@ -80,3 +80,15 @@
   opacity: 0.8;
   letter-spacing: 0.5px;
 }
+@media (max-width: 768px) {
+  .footer {
+    height: 110px;
+    padding-top: 20px;
+  }
+  .text {
+    font-size: 15px;
+  }
+  .subtext {
+    font-size: 12px;
+  }
+}

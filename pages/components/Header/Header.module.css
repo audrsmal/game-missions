@@ -44,3 +44,15 @@
   color: #e6e6e6;
   letter-spacing: 0.5px;
 }
+@media (max-width: 768px) {
+  .title {
+    font-size: 26px;
+  }
+  .subtitle {
+    font-size: 13px;
+  }
+  .header {
+    height: 130px;
+    padding: 10px;
+  }
+}
