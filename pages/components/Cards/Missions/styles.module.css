@@ -1,0 +1,39 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  /* margin-bottom: 20px; */
+}
+
+.missions {
+  background: #1e1e1e;
+  padding: 18px 20px;
+  border-radius: 12px;
+  color: white;
+  width: 760px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+  cursor: pointer;
+  text-align: center;
+  font-size: 16px;
+}
+
+/* Hover effect */
+.missions:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 14px rgba(255, 255, 255, 0.25);
+}
+
+/* Optional: spacing inside the card */
+.missions p {
+  margin: 6px 0;
+}
+
+.task {
+  font-size: 18px;
+  margin-bottom: 10px;
+}

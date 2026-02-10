@@ -1,0 +1,46 @@
+.main {
+  display: flex;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.chrachter {
+  background: #1e1e1e;
+  padding: 1rem;
+  border-radius: 12px;
+  color: white;
+  width: 460px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+.title {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.stats p {
+  margin: 6px 0;
+  font-size: 16px;
+}
+
+.upgradeBtn {
+  margin-top: 12px;
+  padding: 10px 14px;
+  background: #ffd700;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.upgradeBtn:hover {
+  background: #ffea75;
+}
+
+.message {
+  margin-top: 10px;
+  color: #ff6b6b;
+  font-weight: bold;
+}
